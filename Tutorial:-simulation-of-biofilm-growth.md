@@ -27,7 +27,7 @@ cd ..
 This step will generate an executable file named _lmp_mpi_ in _/NUFEB/lammps/src/_ directory.
 
 ### 2. Running a simulation
-Let's use the case _biofilm-monod_ provided in _/NUFEB/examples/_ directory as an example. The model describes a biofilm formation scenario, of which the biofilm will be grown from 40 initial heterotrophs for 9 days. Extracellular Polymeric Substances (EPS) are also excreted by the heterotrophs during the growth.
+Let's use the case _biofilm-monod_ provided in _/NUFEB/examples/_ directory as an example. The model describes a biofilm formation scenario, of which the biofilm is grown from 40 initial heterotrophs for 9 days. Extracellular Polymeric Substances (EPS) are also excreted by the heterotrophs during the growth.
 
 To run the simulation, go to the case directory and run the executable by passing in the input file:
 <pre>
@@ -35,4 +35,13 @@ cd examples/biofilm-monod
 mpirun -np 4 ../../lammps/src/./lmp_mpi -in Inputscript.lammps
 </pre>
 here we are using 4 processors to run the simulation (_-np 4_), meaning that the computational domain is divided into four sub-domains. Each sub-domain is distributed on a different processor to run a partial (1/4) simulation. 
+
+The simulation will output pre-defined information on the screen such as time step, CPU time, number of microbes:
+<img src="https://user-images.githubusercontent.com/3300735/57944990-8fa50c80-78d0-11e9-8ce6-e87b884d595d.png" width="600">
+
+In the mean time, NUFEB also write and save the microbe and grid information into a bunch of .vtu files. 
+
+### 3. Visualising the simulation results
+NUFEB uses Paraview to read output files and visual the results. To install the software, you can either use the command, for example, on Ubuntu: <pre> sudo apt-get install paraview </pre> or download it from its website https://www.paraview.org/download/
+
 
