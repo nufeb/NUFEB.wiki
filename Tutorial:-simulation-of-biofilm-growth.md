@@ -1,4 +1,4 @@
-In this tutorial we provide a step-by-step instruction on how to use NUFEB for simulating a biofilm formation case, and then visualising the result with Paraview.
+In this tutorial, we provide step-by-step instruction on how to use NUFEB for simulating a biofilm formation case and then visualising the result with Paraview.
 
 ### 1. Download and installation
 Make sure you have git, gcc/g++ and openmpi installed on your system. For example, on Ubuntu:
@@ -11,7 +11,7 @@ Get NUFEB source code and submodules for its thirdparty libraries:
 git clone https://github.com/nufeb/NUFEB --recursive
 </pre>
 
-Then, we need to build vtk library for visualising simulation result:
+Then, build vtk library for visualising simulation result:
 <pre>
 cd NUFEB
 cd thirdparty
@@ -36,12 +36,12 @@ mpirun -np 4 ../../lammps/src/./lmp_mpi -in Inputscript.lammps
 </pre>
 here we are using 4 processors to run the simulation (_-np 4_), meaning that the computational domain is divided into four sub-domains. Each sub-domain is distributed on a different processor to run a partial (1/4) simulation. 
 
-The simulation will output pre-defined information on the screen such as time step, CPU time, number of microbes:
+NUFEB will print pre-defined information on the screen such as time step, CPU time, number of microbes:
 <img src="https://user-images.githubusercontent.com/3300735/57944990-8fa50c80-78d0-11e9-8ce6-e87b884d595d.png" width="600">
 
-In the mean time, NUFEB also write and save the microbe and grid information into a bunch of .vtu files. 
+In the meantime, microbe and grid information are frequently saved as .vtu files in the case directory. 
 
 ### 3. Visualising the simulation results
-NUFEB uses Paraview to read output files and visual the results. To install the software, you can either use the command, for example, on Ubuntu: <pre> sudo apt-get install paraview </pre> or download it from its website https://www.paraview.org/download/
+Paraview can be used to read .vtu files and visual the results. To install the software, either use the command, for example, on Ubuntu: <pre> sudo apt-get install Paraview </pre> or download it from its website https://www.paraview.org/download/ 
 
-
+Open the .vtu files in Paraview (_File → Open..._) and select 
