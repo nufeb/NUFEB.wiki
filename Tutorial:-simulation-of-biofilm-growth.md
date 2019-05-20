@@ -63,7 +63,7 @@ Click the _Apply_ button in the _Properties_ panel to apply the file. Then, you 
 width="600">
 
 At this point, particles are represented as points in Paraview. To illustrate them in sphere:
-1. Select the _atom\_\*_ item in _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, the other is for particles. Make sure you choose the particle one). 
+1. Select the _atom\_\*_ item in _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, and the other is for particles. Make sure you choose the one for particles). 
 
 2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. 
 
