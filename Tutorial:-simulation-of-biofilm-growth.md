@@ -57,9 +57,18 @@ Open the vtk files in Paraview (_File → Open..._) by selecting each of the vtk
 
 <img src="https://user-images.githubusercontent.com/3300735/58014351-8eeac100-7af0-11e9-8a41-64be6bc2e5d0.png" width="600">
 
-Click the _Apply_ button in the _Properties_ panel to apply the file. Then, you should see the domain frame and initial particles in the _RenderView_ window:
+Click the _Apply_ button in the _Properties_ panel to apply the file. Then, you should see the domain frame and initial particles in the _RenderView_ window, and you can use <img src="https://user-images.githubusercontent.com/3300735/58017924-58657400-7af9-11e9-9577-0c28b5a482c6.png" width="150"> buttons to play with the simulation:
 
 <img src="https://user-images.githubusercontent.com/3300735/58016473-9eb8d400-7af5-11e9-8e1b-ef20da3ae1ea.png"
 width="600">
 
-You can 
+At this point, particles are represented as points in Paraview. To illustrate them in sphere:
+1. Select the _atom\_\*_ item in _Pipeline Browser_, (note that there are two items named _atom\_\*_, one is for bounding box, the other is for particles. Make sure you choose the particle one). 
+
+2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. 
+
+3. Select the _Glyph1_ item in the _Pipeine Browser_ and in its _Properties_ panel, set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
+
+4. Click the _Apply_ button and particles will be shown as sphere in real size:
+
+<img src="https://user-images.githubusercontent.com/3300735/58022387-3ffb5680-7b05-11e9-8df1-485acfdcb56c.png" width = "600">
