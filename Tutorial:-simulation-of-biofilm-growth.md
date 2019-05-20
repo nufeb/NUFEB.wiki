@@ -69,7 +69,7 @@ At this point, particles are represented as points in Paraview. To illustrate th
 
 3. Select the _Glyph1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
 
-4. Click the _Apply_ button and particles will be shown as sphere in real size:
+4. Click the _Apply_ button and particles will be shown as sphere in their own sizes:
 
 <img src="https://user-images.githubusercontent.com/3300735/58022387-3ffb5680-7b05-11e9-8df1-485acfdcb56c.png" width = "600">
 
