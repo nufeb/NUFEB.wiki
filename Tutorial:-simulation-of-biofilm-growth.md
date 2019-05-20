@@ -35,7 +35,7 @@ cd ..
 This step will generate an executable file named _lmp_mpi_ in _/NUFEB/lammps/src/_ directory.
 
 ### 2. Running simulation
-Let's use the case _biofilm-monod_ provided in _/NUFEB/examples/_ directory as an example. The model describes a biofilm formation scenario, of which the biofilm is grown from 40 initial heterotrophs for 9 days. Extracellular Polymeric Substances (EPS) are also excreted by the heterotrophs during the growth.
+Let's use the case _biofilm-monod_ provided in _/NUFEB/examples/_ directory as an example. The model describes a biofilm formation scenario, where the biofilm is grown from 40 initial heterotrophs for 9 days. Extracellular Polymeric Substances (EPS) are also excreted by the heterotrophs during the growth.
 
 To run the simulation, go to the case directory and run the executable by passing in the input file:
 <pre>
@@ -46,7 +46,7 @@ here we are using 4 processors to run the simulation (_-np 4_), meaning that the
 
 During the simulation, NUFEB will print pre-defined information on the screen such as time step, CPU time, number of microbes:
 
-<img src="https://user-images.githubusercontent.com/3300735/57944990-8fa50c80-78d0-11e9-8ce6-e87b884d595d.png" width="600">
+<img src="https://user-images.githubusercontent.com/3300735/58023620-214a8f00-7b08-11e9-917b-522518c14dfe.png" width="600">
 
 In the meantime, microbe and grid information are frequently saved as vtk format (e.g,.vtk, .vti, .vtr) in the case directory.
 
@@ -63,7 +63,7 @@ Click the _Apply_ button in the _Properties_ panel to apply the file. Then, you 
 width="600">
 
 At this point, particles are represented as points in Paraview. To illustrate them in sphere:
-1. Select the _atom\_\*_ item in _Pipeline Browser_, (note that there are two items named _atom\_\*_, one is for bounding box, the other is for particles. Make sure you choose the particle one). 
+1. Select the _atom\_\*_ item in _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, the other is for particles. Make sure you choose the particle one). 
 
 2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. 
 
@@ -78,7 +78,7 @@ Next, we show how to visualise grid information which, in this case, is nutrient
 
 2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button, and apply it.
 
-3. Select the any of the _GroupDatasets1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Representation_ to "Surface", in _Coloring_ section set the nutrient field you'd like to see, and adjust Opacity (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
+3. Select any of the _GroupDatasets1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Representation_ to "Surface", set the nutrient field you'd like to see in _Coloring_ section, and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
 
 4. Click the _Apply_ button and it will looks like:
 
