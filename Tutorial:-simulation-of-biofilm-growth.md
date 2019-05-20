@@ -67,8 +67,19 @@ At this point, particles are represented as points in Paraview. To illustrate th
 
 2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. 
 
-3. Select the _Glyph1_ item in the _Pipeine Browser_ and in its _Properties_ panel, set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
+3. Select the _Glyph1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
 
 4. Click the _Apply_ button and particles will be shown as sphere in real size:
 
 <img src="https://user-images.githubusercontent.com/3300735/58022387-3ffb5680-7b05-11e9-8df1-485acfdcb56c.png" width = "600">
+
+Next, we show how to visualise grid information which, in this case, is nutrient concentration field:
+1. Select all the _grid\_x\_\*_ items in _Pipeline Browser_ (_x_ is processor ID).
+
+2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button, and apply it.
+
+3. Select the any of the _GroupDatasets1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Representation_ to "Surface", in _Coloring_ section set the nutrient field you'd like to see, and adjust Opacity (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
+
+4. Click the _Apply_ button and it will looks like:
+
+<img src="https://user-images.githubusercontent.com/3300735/58023229-31ae3a00-7b07-11e9-846e-7ab33f848036.png" width = "600">
