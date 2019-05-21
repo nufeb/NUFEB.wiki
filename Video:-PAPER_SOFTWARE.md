@@ -13,7 +13,7 @@ condition (1 × 10<sup>−4</sup> kg/m<sup>3</sup> ).
 <br/><br/>
 (↓ Youtube video)
 
-[![](https://img.youtube.com/vi/g-nFfpwfR_g.jpg)](https://www.youtube.com/watch?v=g-nFfpwfR_g)
+[![](https://img.youtube.com/vi/g-nFfpwfR_g/0.jpg)](https://www.youtube.com/watch?v=g-nFfpwfR_g)
 
 
 S2 Video (). Biofilm removal at U<sub>f</sub> = 0.2 m/s . Large chunks of microbes detach
@@ -23,7 +23,7 @@ changes from a rough to a flat surface.
 <br/><br/>
 (↓ Youtube video)
 
-[![youtube video](https://img.youtube.com/vi/DrDD7_OZNQ4/0.jpg)](https://www.youtube.com/watch?v=DrDD7_OZNQ4)
+[![youtube video](https://img.youtube.com/vi/jbZ76QhPzk0/0.jpg)](https://www.youtube.com/watch?v=jbZ76QhPzk0)
 
 S3 Video. Biofilm removal at U<sub>f</sub> = 0.1 m/s. The top of the biofilm is highly
 elongated. Small clusters erode from the deforming biofilm and the amount of biomass
@@ -32,7 +32,7 @@ removed is less than the U<sub>f</sub> = 0.2 m/s case.
 <br/><br/>
 (↓ Youtube video)
 
-[![youtube video](https://img.youtube.com/vi/DrDD7_OZNQ4/0.jpg)](https://www.youtube.com/watch?v=DrDD7_OZNQ4)
+[![youtube video](https://img.youtube.com/vi/1ju693u4V-w/0.jpg)](https://www.youtube.com/watch?v=1ju693u4V-w)
 
 S4 Video. Biofilm deformation and detachment with periodic wall at
 U<sub>f</sub> = 0.2 m/s. Microbes crossing the boundary will re-appear on the opposite side of
@@ -42,7 +42,8 @@ surface or re-agglomerate with other clusters.
 <br/><br/>
 (↓ Youtube video)
 
-[![youtube video](https://img.youtube.com/vi/DrDD7_OZNQ4/0.jpg)](https://www.youtube.com/watch?v=DrDD7_OZNQ4)
+[![youtube video](https://img.youtube.com/vi/0o5_1LfuqTQ/0.jpg)](https://www.youtube.com/watch?v=0o5_1LfuqTQ)
+
 S5 Video (c2-biofilm-100proc) **Growth of a large biofilm system**. The multiple species
 biofilm is grown without flow and reaches 2.3 × 10<sup>7</sup> particles after 160 hours (CPU time
 = 30 hours). The biofilm forms a wavy structure because of the high nutrient
