@@ -19,7 +19,7 @@ Get NUFEB source code and submodules for its third-party libraries:
 git clone https://github.com/nufeb/NUFEB --recursive
 </pre>
 
-Build vtk library for visualising simulation result:
+Build VTK library for visualising simulation result:
 <pre>
 cd NUFEB
 cd thirdparty
@@ -27,7 +27,7 @@ cd thirdparty
 </pre>
 This installation will take a while (20-60 mins depending on your system) to complete.
 
-Now, we can return to the main directory and build NUFEB software with the vtk support:
+Now, we can return to the main directory and build NUFEB software with the VTK support:
 <pre>
 cd ..
 ./install-vtk.sh --enable-vtk
@@ -48,12 +48,12 @@ During the simulation, NUFEB will print pre-defined information on the screen su
 
 <img src="https://user-images.githubusercontent.com/3300735/58023620-214a8f00-7b08-11e9-917b-522518c14dfe.png" width="600">
 
-In the meantime, microbe and grid information are frequently saved as vtk format (e.g,.vtk, .vti, .vtr) in the case directory.
+In the meantime, microbe and grid information are frequently saved as VTK format (e.g,.vtk, .vti, .vtr) in the case directory.
 
 ### 3. Visualising result
-Paraview can be used to read vtk format and visualise the simulation result.
+Paraview can be used to read VTK format and visualise the simulation result.
 
-Open the vtk files in Paraview (_File → Open..._) by selecting each of the vtk file group:
+Open the VTK files in Paraview (_File → Open..._) by selecting each of the VTK file group:
 
 <img src="https://user-images.githubusercontent.com/3300735/58014351-8eeac100-7af0-11e9-8a41-64be6bc2e5d0.png" width="600">
 
