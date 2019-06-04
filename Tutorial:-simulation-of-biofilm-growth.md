@@ -3,14 +3,14 @@ In this tutorial, we provide step-by-step instruction on how to use NUFEB for si
 ### 1. Building NUFEB
 Make sure you have git, gcc/g++, openmpi and Paraview installed on your system. For example, on Ubuntu:
 <pre>
-sudo apt-get install git-core g++ openmpi-bin openmpi-common
+sudo apt-get install git-core g++ openmpi-bin openmpi-common libopenmpi-dev
 </pre>
 on Centos:
 <pre>
-sudo yum install git gcc-c++ openmpi
+sudo yum install git gcc-c++ openmpi openmpi-devel
 </pre>
 
-For Paraview, we recommend to download it from its website:
+For Paraview, we recommend you to download it from its website:
 https://www.paraview.org/download.
 The executable _paraview_ is located in _/ParaView-xxx/bin/_ directory.
 
@@ -53,7 +53,7 @@ In the meantime, microbe and grid information are frequently saved as VTK format
 ### 3. Visualising result
 Paraview can be used to read VTK format and visualise the simulation result.
 
-Open the VTK files in Paraview (_File → Open..._) by selecting each of the VTK file group:
+Open the VTK files in Paraview (_File → Open..._) by selecting each of the VTK filegroup:
 
 <img src="https://user-images.githubusercontent.com/3300735/58014351-8eeac100-7af0-11e9-8a41-64be6bc2e5d0.png" width="600">
 
@@ -67,7 +67,7 @@ At this point, particles are represented as points in Paraview. To illustrate th
 
 2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. 
 
-3. Select the _Glyph1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
+3. Select the _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
 
 4. Click the _Apply_ button and particles will be shown as sphere in their own sizes:
 
@@ -76,9 +76,9 @@ At this point, particles are represented as points in Paraview. To illustrate th
 Next, we show how to visualise grid information which, in this case, is nutrient concentration field:
 1. Select all the _grid\_x\_\*_ items in _Pipeline Browser_ (_x_ is processor ID).
 
-2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button, and apply it.
+2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button, and apply the change by clicking the _Apply_ button.
 
-3. Select any of the _GroupDatasets1_ item in the _Pipeline Browser_ and in its _Properties_ panel: set the _Representation_ to "Surface", set the nutrient field you'd like to see in _Coloring_ section, and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
+3. Select any of the _GroupDatasets1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Representation_ to "Surface", set the nutrient field you'd like to see in _Coloring_ section, and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
 
 4. Click the _Apply_ button and it will looks like:
 
