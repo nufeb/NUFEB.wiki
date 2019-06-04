@@ -76,7 +76,8 @@ At this point, particles are represented as points in Paraview. To illustrate th
 Next, we show how to visualise grid information which, in this case, is nutrient concentration field:
 1. Select all the _grid\_x\_\*_ items in _Pipeline Browser_ (_x_ is processor ID).
 
-2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button, and apply the change by clicking the _Apply_ button.
+2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button
+to group the items, then apply the change by clicking the _Apply_ button.
 
 3. Select any of the _GroupDatasets1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Representation_ to "Surface", set the nutrient field you'd like to see in _Coloring_ section, and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
 
