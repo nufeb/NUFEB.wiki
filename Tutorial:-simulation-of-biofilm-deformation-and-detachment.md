@@ -42,11 +42,21 @@ ls $FOAM_USER_APPBIN$
 </pre>
 an executable file named _lammpsFoam_ should be in the directory.
 
-### 1. Running simulation
-We consider the case _c1-deform-fixwall-0.4u_ provided in _/NUFEB/examples/PAPER-SOFTWARE_ directory as an example, which models a hydrodynamic biofilm. We apply fluid flow (Uf = 0.4m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
+### 2. Running simulation
+We consider the case _c1-deform-fixwall-0.4u_ provided in _/NUFEB/examples/PAPER-SOFTWARE_ directory as an example, which models a hydrodynamic biofilm. The model applies fluid flow (Uf = 0.4m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
 
 To run the simulation, go to the case directory and run the _Allrun.sh_ script file:
 <pre>
 cd examples/PAPER-SOFTWARE/c1-deform-fixwall-0.4u
 ./Allrun.sh
 </pre>
+The simulation will takes about 30mins to finish due to the complexity of the model. Once it finishes, type the following command to convert the simulation result into VTK format:
+<pre>
+foamToVTK
+</pre>
+The VTK files will be saved in _/VTK_ directory.
+
+### 3. Visualising result
+We use Paraview to visualise the simulaiton result.
+
+Open the VTK files in Paraview (_File → Open..._) by selecting each of the vtk file group:
