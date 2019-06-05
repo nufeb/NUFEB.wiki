@@ -15,7 +15,7 @@ on Centos:
 sudo yum install git gcc-c++ openmpi openmpi-devel
 </pre>
 
-For Paraview, we recommend to download it from its website:
+We recommend you download the Paraview from its website:
 https://www.paraview.org/download.
 The executable _paraview_ is located in _/ParaView-xxx/bin/_ directory.
 
@@ -25,22 +25,26 @@ git clone https://github.com/nufeb/NUFEB --recursive
 </pre>
 
 #### Building SediFoam
-The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. We recommend you to refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0/Ubuntu for installing OpenFoam 2.4.0 on any Linux distributions. 
+The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. You may refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0/Ubuntu for installing OpenFoam 2.4.0 on any Linux distributions. 
 
-Once the OpenFoam is install, we can build the SediFoam using the installation file:
+Once the OpenFoam is installed, we can build the SediFoam using the installation file:
 <pre>
 cd NUFEB
 cd thirdparty
 ./install-sedifoam.sh
 </pre>
-Note that if you are using Centos, please replace the line "cat Make/options-ubuntu-openmpi >> Make/options" with "cat Make/options-linux-openmpi >> Make/options" in 
+
+Note that if you are using Centos, please replace the line "cat Make/options-ubuntu-openmpi >> Make/options" with "cat Make/options-linux-openmpi >> Make/options" in the
 _install-sedifoam.sh_ file. 
 
 Type the following command to check whether the build is successful:
 <pre>
-ls $FOAM_USER_APPBIN$
+ls $FOAM_USER_APPBIN/
 </pre>
-an executable file named _lammpsFoam_ should be in the directory.
+an executable file named _lammpsFoam_ should be in the directory:
+
+<img src="https://user-images.githubusercontent.com/3300735/58954242-8650e680-8790-11e9-943d-dd2f98a181f7.png"
+width="400">
 
 ### 2. Running simulation
 We consider the case _c1-deform-fixwall-0.6u_ provided in _/NUFEB/examples/PAPER-SOFTWARE_ directory as an example, which models a hydrodynamic biofilm. The model applies fluid flow (Uf = 0.6m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
@@ -64,19 +68,19 @@ Open the VTK files in Paraview (_File → Open..._) by selecting two VTK filegro
 1. the grid data _c1-deform-fixwall-0.6\_..vtk_ in _/VTK_ directory.
 2. the particle data _defaultCloud\_..vtk_ in _VTK/lagrangian/defaultCloud_ directory.
 
-Then click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button:
+Then click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button:
 
 <img src="https://user-images.githubusercontent.com/3300735/58950575-040ff480-8787-11e9-9be9-40b48a96e3f7.png"
 width="400">
 
 #### Visualising field
-To visualise field data:
+To visualise the field data:
 
 1. Select the _c1-deform-fixwall-0.6\_*_ item in the _Pipeline Browser_.
 
-2. In the _Properties_ panel: set the field you'd like to see in _Coloring_ section (for example, the velocity field _Ub_), and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
+2. In the _Properties_ panel: set the field you'd like to see in _Coloring_ section (for example, the velocity field _Ub_), and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ to let opacity works). 
 
-3. Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button. 
+3. Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button. 
 
 You can use <img src="https://user-images.githubusercontent.com/3300735/58017924-58657400-7af9-11e9-9577-0c28b5a482c6.png" width="150"> buttons to play with the simulation:
 
@@ -92,8 +96,8 @@ Next, we show how to visualise particle information:
 
 3. Select the _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "d" (diameter), set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points".
 
-4. Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as sphere in their own sizes.
+4. Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as sphere in their own sizes.
 
-5. You can also set the coloring scheme by changing the settings in _Coloring_ section. for example, display the particle color based on _type_, in this case, blue is for HET and red is for EPS:
+5. You can also set the coloring scheme by changing the settings in the _Coloring_ section. for example, display the particle color based on _type_, in this case, blue is for heterotrophs and red is for EPS:
 
 <img src="https://user-images.githubusercontent.com/3300735/58952951-037a5c80-878d-11e9-94c4-a2d061b4c16b.png" width = "600">
