@@ -8,11 +8,11 @@ In this tutorial, we demonstrate how to simulate and visualise a biofilm system 
 #### Downloading NUFEB
 Make sure you have git, gcc/g++, openmpi and Paraview installed on your system. For example, on Ubuntu:
 <pre>
-sudo apt-get install git-core g++ openmpi-bin openmpi-common
+sudo apt-get install git-core g++ openmpi-bin openmpi-common libopenmpi-dev
 </pre>
 on Centos:
 <pre>
-sudo yum install git gcc-c++ openmpi
+sudo yum install git gcc-c++ openmpi openmpi-devel
 </pre>
 
 For Paraview, we recommend to download it from its website:
@@ -25,7 +25,7 @@ git clone https://github.com/nufeb/NUFEB --recursive
 </pre>
 
 #### Building SediFoam
-The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. We recommend referring the website, for example, https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0/Ubuntu for installing OpenFoam 2.4.0 on any Linux distributions. 
+The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. We recommend you to refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0/Ubuntu for installing OpenFoam 2.4.0 on any Linux distributions. 
 
 Once the OpenFoam is install, we can build the SediFoam using the installation file:
 <pre>
@@ -43,11 +43,11 @@ ls $FOAM_USER_APPBIN$
 an executable file named _lammpsFoam_ should be in the directory.
 
 ### 2. Running simulation
-We consider the case _c1-deform-fixwall-0.4u_ provided in _/NUFEB/examples/PAPER-SOFTWARE_ directory as an example, which models a hydrodynamic biofilm. The model applies fluid flow (Uf = 0.4m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
+We consider the case _c1-deform-fixwall-0.6u_ provided in _/NUFEB/examples/PAPER-SOFTWARE_ directory as an example, which models a hydrodynamic biofilm. The model applies fluid flow (Uf = 0.6m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
 
 To run the simulation, go to the case directory and run the _Allrun.sh_ script file:
 <pre>
-cd examples/PAPER-SOFTWARE/c1-deform-fixwall-0.4u
+cd examples/PAPER-SOFTWARE/c1-deform-fixwall-0.6u
 ./Allrun.sh
 </pre>
 The simulation will take about 30mins to finish due to the complexity of the model. Once it finishes, type the following command to convert the simulation result into VTK format:
@@ -61,9 +61,39 @@ Now, we use Paraview to visualise the simulation result.
 
 Open the VTK files in Paraview (_File → Open..._) by selecting two VTK filegroups:
 
-1. the grid data _c1-deform-fixwall-0.4.vtk_ in _/VTK_ directory:
+1. the grid data _c1-deform-fixwall-0.6\_..vtk_ in _/VTK_ directory.
+2. the particle data _defaultCloud\_..vtk_ in _VTK/lagrangian/defaultCloud_ directory.
 
+Then click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button:
 
-2. the particle data _cloud.vtk_ in xxx directory:
+<img src="https://user-images.githubusercontent.com/3300735/58950575-040ff480-8787-11e9-9be9-40b48a96e3f7.png"
+width="400">
 
-Then click the _Apply_ button 
+#### Visualising field
+To visualise field data:
+
+1. Select the _c1-deform-fixwall-0.6\_*_ item in the _Pipeline Browser_.
+
+2. In the _Properties_ panel: set the field you'd like to see in _Coloring_ section (for example, the velocity field _Ub_), and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
+
+3. Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button. 
+
+You can use <img src="https://user-images.githubusercontent.com/3300735/58017924-58657400-7af9-11e9-9577-0c28b5a482c6.png" width="150"> buttons to play with the simulation:
+
+<img src="https://user-images.githubusercontent.com/3300735/58952062-ab425b00-878a-11e9-8229-30b2b0795ee7.png"
+width="600">
+
+#### Visualising particles
+Next, we show how to visualise particle information:
+
+1. Select the _defaultCloud\_*_ item in the _Pipeline Browser_.
+
+2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. This will create a new item named _Glyph1_ in the _Pipeline Browser_.
+
+3. Select the _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "d" (diameter), set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points".
+
+4. Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as sphere in their own sizes.
+
+5. You can also set the coloring scheme by changing the settings in _Coloring_ section. for example, display the particle color based on _type_, in this case, blue is for HET and red is for EPS:
+
+<img src="https://user-images.githubusercontent.com/3300735/58952951-037a5c80-878d-11e9-94c4-a2d061b4c16b.png" width = "600">
