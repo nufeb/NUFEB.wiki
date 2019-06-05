@@ -30,7 +30,7 @@ This installation will take a while (20-60 mins depending on your system) to com
 Now, we can return to the main directory and build NUFEB software with the VTK support:
 <pre>
 cd ..
-./install-vtk.sh --enable-vtk
+./install.sh --enable-vtk
 </pre>
 This step will generate an executable file named _lmp_mpi_ in _/NUFEB/lammps/src/_ directory.
 
