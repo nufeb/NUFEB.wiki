@@ -6,4 +6,5 @@ Welcome to the NUFEB wiki!
 
 2. Videos
    * [Video: PAPER_SOFTWARE](https://github.com/nufeb/NUFEB/wiki/Video:-PAPER_SOFTWARE)
+   * [Video: PAPER_NUFEB2](https://github.com/nufeb/NUFEB/wiki/Video:-PAPER_NUFEB2)
    * [Video: examples](https://github.com/nufeb/NUFEB/wiki/Video:-examples)
