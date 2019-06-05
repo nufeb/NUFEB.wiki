@@ -25,7 +25,7 @@ git clone https://github.com/nufeb/NUFEB --recursive
 </pre>
 
 #### Building SediFoam
-The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. You may refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0/ for installing OpenFoam 2.4.0 on any Linux distributions. 
+The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. You may refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0 for installing OpenFoam 2.4.0 on any Linux distributions. 
 
 Once the OpenFoam is installed, we can build the SediFoam using the installation file:
 <pre>
