@@ -63,18 +63,20 @@ Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-8
 width="600">
 
 At this point, particles are represented as points in Paraview. To illustrate them in sphere:
-1. Select the _atom\_\*_ item in _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, and the other is for particles. Make sure you choose the one for particles). 
+1. Select the _atom\_\*_ item in the _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, and the other is for particles. Make sure you choose the one for particles). 
 
-2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. 
+2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. This will create a new item named _Glyph1_ in the _Pipeline Browser_.
 
-3. Select the _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points", and you can also set the coloring scheme by changing the settings in _Coloring_ section.
+3. Select the _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points".
 
-4. Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as sphere in their own sizes:
+4. Click the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as sphere in their own sizes.
+
+5. You can also set the coloring scheme by changing the settings in _Coloring_ section. for example, display the particle color based on _type_, in this case, blue is for HET and red is for EPS:
 
 <img src="https://user-images.githubusercontent.com/3300735/58022387-3ffb5680-7b05-11e9-8df1-485acfdcb56c.png" width = "600">
 
 Next, we show how to visualise grid information which, in this case, is nutrient concentration field:
-1. Select all the _grid\_x\_\*_ items in _Pipeline Browser_ (_x_ is processor ID).
+1. Select all the _grid\_x\_\*_ items in the _Pipeline Browser_ (_x_ is processor ID).
 
 2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button
 to group the items, then apply the change by clicking the <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button.
