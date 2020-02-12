@@ -6,13 +6,13 @@ In this tutorial, we demonstrate how to simulate and visualise a biofilm system 
 ### 1. Installation
 
 #### Downloading NUFEB
-Make sure you have git, gcc/g++, openmpi and Paraview installed on your system. For example, on Ubuntu:
+Make sure you have cmake, git, gcc/g++, openmpi and Paraview installed on your system. For example, on Ubuntu:
 <pre>
-sudo apt-get install git-core g++ openmpi-bin openmpi-common libopenmpi-dev
+sudo apt-get install cmake git-core g++ openmpi-bin openmpi-common libopenmpi-dev
 </pre>
 on Centos:
 <pre>
-sudo yum install git gcc-c++ openmpi openmpi-devel
+sudo yum install cmake git gcc-c++ openmpi openmpi-devel
 </pre>
 
 We recommend you download the Paraview from its website:
