@@ -1,15 +1,21 @@
-In this tutorial, we provide step-by-step instruction on how to use NUFEB for simulating a biofilm formation case and then visualising the result with Paraview.
+In this tutorial, we provide step-by-step instructions on how to use NUFEB for simulating a biofilm formation case and then visualising the result with Paraview.
 
 ### 1. Building NUFEB
-Make sure you have cmake, git, gcc/g++, openmpi, OpenGL and Paraview installed on your system. For example, on Ubuntu:
+Make sure you have cmake, git, gcc/g++, openmpi and Paraview installed on your system. For example, on Ubuntu:
 <pre>
 sudo apt update
-sudo apt-get install cmake git-core g++ openmpi-bin openmpi-common libopenmpi-dev libglu1-mesa-dev freeglut3-dev mesa-common-dev
+sudo apt-get install cmake git-core g++ openmpi-bin openmpi-common libopenmpi-dev 
 </pre>
 on Centos:
 <pre>
 sudo yum update
 sudo yum install cmake git gcc-c++ openmpi openmpi-devel
+</pre>
+
+Some Ubuntu systems also requires OpenGL to be installed manually:
+
+<pre>
+sudo apt-get install libglu1-mesa-dev freeglut3-dev mesa-common-dev
 </pre>
 
 For Paraview, we recommend you to download it from its website:
