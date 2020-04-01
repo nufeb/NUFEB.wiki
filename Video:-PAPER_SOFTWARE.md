@@ -1,5 +1,4 @@
-This page shows the videos used in the manuscript: "NUFEB: A Massively Parallel Simulator for Individual-based
-Modelling of Microbial Communities". The input files can be found in _\NUFEB\examples\PAPER-SOFTWARE_.
+This page shows the videos used in the manuscript: Li B, et al. “NUFEB: A Massively Parallel Simulator for Individual-based Modelling of Microbial Communities.” PLoS Computational Biology 2019, 15 (12). The input files can be found in _\NUFEB\examples\PAPER-SOFTWARE_.
 <br/><br/>
 (↓ Youtube video)
 
