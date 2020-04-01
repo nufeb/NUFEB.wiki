@@ -11,5 +11,5 @@ Tutorials
 
 Videos
    * [Video: PAPER_NUFEB_TOOL](https://github.com/nufeb/NUFEB/wiki/Video:-PAPER_NUFEB_TOOL)
-   * [Video: PAPER_NUFEB_CHEMICALIBM](https://github.com/nufeb/NUFEB/wiki/Video:-PAPER_CHEMICALIBM)
+   * [Video: PAPER_CHEMICAL_IBM](https://github.com/nufeb/NUFEB/wiki/Video:-PAPER_CHEMICAL_IBM)
    * [Video: examples](https://github.com/nufeb/NUFEB/wiki/Video:-examples)
