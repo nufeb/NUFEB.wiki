@@ -32,7 +32,7 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/
 install/master/install)" < /dev/null 2> /dev/null
 </pre>
 
-Then type the following command to install the libraries:
+then type the following command to install the libraries:
 <pre>
 brew install gcc open-mpi cmake git
 </pre>
@@ -59,7 +59,7 @@ git pull
 
 
 ### 3. Compiling NUFEB
-Use the script file install.sh provided in NUFEB/ directory to compile the
+Use the script file install.sh provided in -/NUFEB/_ directory to compile the
 code:
 
 <pre>
@@ -92,10 +92,9 @@ When finished, you should have an executable _lmp_mpi_ or _lmp_serial_ in _/NUFE
 directory and its path will be automatically added to the system.
 
 
-### 4. Compiling NUFEB with fluid dynamics solver (CFD-DEM)
-NUFEB employs and extends CFD-DEM solver SediFoam for the simulation of fluid dynamics. The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0.
-We recommend you refer the website https://openfoamwiki.net/index.php/Installation/
-Linux/OpenFOAM-2.4.0 for the OpenFoam installation. Then use the script _install-sedifoam.sh_
+### 4. Compiling NUFEB with fluid dynamics solver (SediFOAM)
+NUFEB employs and extends CFD-DEM solver SediFOAM for the simulation of fluid dynamics. The current version of SediFoam is supported by SediFOAM 2.3.0, 2.3.x, 2.4.0.
+We recommend you refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0 for the OpenFoam installation. Then use the script _install-sedifoam.sh_
 in _/NUFEB/thirdparty/_ directory to compile the code:
 
 <pre>
