@@ -91,13 +91,37 @@ cd ..
 When finished, you should have an executable _lmp_mpi_ or _lmp_serial_ in _/NUFEB/lammps/src/_
 directory and its path will be automatically added to the system.
 
+### 4. Running NUFEB
 
-### 4. Compiling NUFEB with fluid dynamics solver (SediFOAM)
-NUFEB employs and extends CFD-DEM solver SediFOAM for the simulation of fluid dynamics. The current version of SediFoam is supported by SediFOAM 2.3.0, 2.3.x, 2.4.0.
-We recommend you refer the website https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.4.0 for the OpenFoam installation. Then use the script _install-sedifoam.sh_
-in _/NUFEB/thirdparty/_ directory to compile the code:
+By default, NUFEB runs by reading commands from standard input. Thus if you run the
+NUFEB executable by itself, e.g.
 
 <pre>
-cd thirdparty
-./install-sedifoam.sh
+$ mpirun -np 4 lmp_mpi
 </pre>
+
+it will simply wait, expecting commands from the keyboard. Note that for parallel environments you also need to specify the number of processors by using ‘-np X’ command-line
+switch.
+
+Typically you should put commands in an input script and use I/O redirection, e.g.
+<pre>
+$ mpirun -np 4 lmp_mpi -in Inputscript.lammps
+</pre>
+
+If NUFEB is compiled as serial version, you can simply pass the input file into the executable “lmp_serial” in order to run a simulation:
+<pre>
+$ lmp_serial < Inputscript.lammps
+</pre>
+
+NUFEB provides several examples in the _/NUFEB/examples/_ directory. To run the examples, go to one of the subdirectories and run NUFEB executable by passing in the input
+file, for example:
+<pre>
+$ cd NUFEB/examples/biofilm-monod/
+$ mpirun -np 4 lmp_mpi -in Inputscript.lammps
+</pre>
+or
+<pre>
+$ mpirun -np 4 lmp_mpi -in Inputscript-vtk.lammps
+</pre>
+if you enabled vtk library. Output files will be generated and saved in the same directory
+during the simulation.
