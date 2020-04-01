@@ -2,7 +2,7 @@ This page shows the videos used in the manuscript:
 
 Gogulancea V, et al. “Individual Based model links thermodynamics and environmental conditions to microbial growth.” Frontiers in microbiology 2019, 10, 1871. 
 
-The input files can be found in _\NUFEB\examples\PAPER-NUFEB2_.
+The input files can be found in _\NUFEB\examples\PAPER-CHEMICAL-IBM_.
 <br/><br/>
 (↓ Youtube video)
 
