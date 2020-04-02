@@ -26,7 +26,7 @@ width="400">
 
 ### 2. Installing Linux distros from Microsoft Store
 1. Open **Microsoft Store**.
-2. Search for the Linux distribution that you want to install (for using NUFEB, we recommand Ubuntu 18.04 LTS).
+2. Search for the Linux distribution that you want to install (for using NUFEB, we recommend Ubuntu 18.04 LTS).
 
 <img src="https://user-images.githubusercontent.com/3300735/78188537-5170f700-7468-11ea-830c-73c08c3058cf.png" 
 width="600">
