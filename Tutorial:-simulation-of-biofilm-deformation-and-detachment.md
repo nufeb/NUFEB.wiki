@@ -34,9 +34,6 @@ cd thirdparty
 ./install-sedifoam.sh
 </pre>
 
-Note that if you are using Centos, please replace the line "cat Make/options-ubuntu-openmpi >> Make/options" with "cat Make/options-linux-openmpi >> Make/options" in the
-_install-sedifoam.sh_ file. 
-
 Type the following command to check whether the build is successful:
 <pre>
 ls $FOAM_USER_APPBIN/
@@ -47,15 +44,16 @@ an executable file named _lammpsFoam_ should be in the directory:
 width="400">
 
 ### 2. Running simulation
-We consider the case _c1-deform-fixwall-0.6u_ provided in _/NUFEB/examples/PAPER-SOFTWARE_ directory as an example, which models a hydrodynamic biofilm. The model applies fluid flow (Uf = 0.6m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
+We consider the case _c1-deform-fixwall-0.6u_ provided in _/NUFEB/examples/PAPER-NUFEB-TOOL_ directory as an example, which models a hydrodynamic biofilm. The model applies fluid flow (Uf = 0.6m/s) to a pre-grown biofilm that consists of heterotrophs and their EPS production. The pre-grown biofilm is generated from the case _c1-deform-growth_ in the same directory and read as a restart file.
 
-To run the simulation, go to the case directory and run the _Allrun.sh_ script file:
+To run the simulation, go to the case directory and run the _AllrunParallel.sh_ script file:
 <pre>
-cd examples/PAPER-SOFTWARE/c1-deform-fixwall-0.6u
+cd examples/PAPER-NUFEB-TOOL/c1-deform-fixwall-0.6u
 ./Allrun.sh
 </pre>
-The simulation will take about 30mins to finish due to the complexity of the model. Once it finishes, type the following command to convert the simulation result into VTK format:
+The simulation will run with 4 processes and take about 10 mins to finish due to the complexity of the model. Once it finishes, type the following commands to reconstruct a decomposed case and convert the result into VTK format:
 <pre>
+reconstructPar
 foamToVTK
 </pre>
 The VTK files will be saved in _/VTK_ directory.
