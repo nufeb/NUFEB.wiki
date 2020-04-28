@@ -48,7 +48,7 @@ Let's use the case _biofilm-monod_ provided in _/NUFEB/examples/_ directory as a
 To run the simulation, go to the case directory and run the executable by passing in the input file:
 <pre>
 cd examples/biofilm-monod
-mpirun -np 4 ../../lammps/src/./lmp_mpi -in Inputscript-vtk.lammps
+mpirun -np 4 lmp_mpi -in Inputscript-vtk.lammps
 </pre>
 here we are using 4 processors to run the simulation (_-np 4_), meaning that the computational domain is divided into four sub-domains. Each sub-domain is distributed on a different processor to run a partial (1/4) simulation. 
 
