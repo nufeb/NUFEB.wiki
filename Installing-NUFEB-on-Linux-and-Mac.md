@@ -58,7 +58,7 @@ git pull
 
 
 ### 3. Compiling NUFEB
-Use the script file install.sh provided in -/NUFEB/_ directory to compile the
+Use the script file install.sh provided in _/NUFEB/_ directory to compile the
 code:
 
 <pre>
@@ -82,7 +82,7 @@ corresponding argument. For example, to compile NUFEB with VTK library:
 
 <pre>
 cd thirdparty
-./install-vtk
+./install-vtk.sh
 cd ..
 ./install.sh --enable-vtk
 </pre>
