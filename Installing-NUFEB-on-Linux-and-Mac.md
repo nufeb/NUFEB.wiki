@@ -1,8 +1,7 @@
 This section covers instructions on how to compile NUFEB and get started.
 
 ### 1. Pre-compilation instructions
-Before compiling NUFEB, please make sure you have installed with the following pack-
-ages depending upon the operating system used:
+Before compiling NUFEB, please make sure you have installed with the following packages depending upon the operating system used:
 1. gcc/g++ (https://gcc.gnu.org/)
 2. openmpi (https://www.open-mpi.org/)
 3. git (https://git-scm.com/)
@@ -15,7 +14,7 @@ On Ubuntu:
 sudo apt update
 sudo apt-get install cmake git-core g++ openmpi-bin openmpi-common libopenmpi-dev 
 </pre>
-Some Ubuntu systems also requires OpenGL to be installed manually:
+Some Ubuntu systems also require OpenGL to be installed manually:
 <pre>
 sudo apt-get install libglu1-mesa-dev freeglut3-dev mesa-common-dev
 </pre>
