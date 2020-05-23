@@ -115,7 +115,7 @@ $ lmp_serial < Inputscript.lammps
 NUFEB provides several examples in the _/NUFEB/examples/_ directory. To run the examples, go to one of the subdirectories and run NUFEB executable by passing in the input
 file, for example:
 <pre>
-$ cd NUFEB/examples/biofilm-monod/
+$ cd NUFEB/examples/biofilm-het/
 $ mpirun -np 4 lmp_mpi -in Inputscript.lammps
 </pre>
 or
