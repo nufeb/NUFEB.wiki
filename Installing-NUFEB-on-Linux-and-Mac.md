@@ -25,20 +25,20 @@ sudo yum update
 sudo yum install cmake git gcc-c++ openmpi openmpi-devel
 </pre>
 
-On MacOS, you need to use Homebrew to install the required libraries:
+On MacOS, use Homebrew to install the required libraries:
 <pre>
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/
 install/master/install)" < /dev/null 2> /dev/null
 </pre>
 
-then type the following command to install the libraries:
+then type the following command for the library installation:
 <pre>
 brew install gcc open-mpi cmake git
 </pre>
 
 
 ### 2. Downloading NUFEB
-You can use GIT checkout and update commands to get the NUFEB files once and then stay current. 
+Use GIT checkout and update commands to get the NUFEB files once and then stay current. 
 To do this, use the clone command to create a local copy of NUFEB Github repository:
 
 <pre>
@@ -49,7 +49,7 @@ Once the command completes, a new directory named "NUFEB" will be created on
 your machine which contains the latest NUFEB source code, examples, LAMMPS
 and thirdparty libraries.
 After initial cloning, as bug fixes and new features are added to NUFEB, you can stay
-up-to-date by typing the following GIT commands from within the _/NUFEB/_ directory:
+up-to-date by typing the following GIT commands in the _/NUFEB/_ directory:
 
 <pre>
 git checkout master
@@ -77,7 +77,7 @@ available options:
 | --static | compile as a static library |
 | --shared | compile as a shared library |
 
-Note that in order to compile NUFEB with VTK or HDF5 library, you will need to install the library provided in _/NUFEB/thirdparty/_ directory. Then compile the NUFEB with the
+Note that in order to compile NUFEB with VTK or HDF5, you will need to install the corresponding library provided in _/NUFEB/thirdparty/_ directory. Then compile NUFEB with the
 corresponding argument. For example, to compile NUFEB with VTK library:
 
 <pre>
@@ -88,7 +88,7 @@ cd ..
 </pre>
 
 When finished, you should have an executable _lmp_mpi_ or _lmp_serial_ in _/NUFEB/lammps/src/_
-directory and its path will be automatically added to the system.
+directory and its path will be automatically added to the system (.bashrc).
 
 ### 4. Running NUFEB
 
@@ -107,12 +107,12 @@ Typically you should put commands in an input script and use I/O redirection, e.
 $ mpirun -np 4 lmp_mpi -in Inputscript.lammps
 </pre>
 
-If NUFEB is compiled as serial version, you can simply pass the input file into the executable “lmp_serial” in order to run a simulation:
+If NUFEB is compiled as serial version, use executable “lmp_serial” to run a simulation:
 <pre>
 $ lmp_serial < Inputscript.lammps
 </pre>
 
-NUFEB provides several examples in the _/NUFEB/examples/_ directory. To run the examples, go to one of the subdirectories and run NUFEB executable by passing in the input
+We provide several examples in the _/NUFEB/examples/_ directory. To run the examples, go to one of the subdirectories and run NUFEB executable by passing in the input
 file, for example:
 <pre>
 $ cd NUFEB/examples/biofilm-het/
@@ -122,5 +122,5 @@ or
 <pre>
 $ mpirun -np 4 lmp_mpi -in Inputscript-vtk.lammps
 </pre>
-if you enabled vtk library. Output files will be generated and saved in the same directory
+if the VTK library is enabled. Output files will be generated and saved in the same directory
 during the simulation.
