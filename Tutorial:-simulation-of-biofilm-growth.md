@@ -56,30 +56,30 @@ During the simulation, NUFEB will print pre-defined information on the screen su
 
 <img src="https://user-images.githubusercontent.com/3300735/58023620-214a8f00-7b08-11e9-917b-522518c14dfe.png" width="600">
 
-In the meantime, microbe and grid information are frequently saved as VTK format (e.g,.vtk, .vti, .vtr) in the case directory.
+In the meantime, microbe and grid information are frequently saved as VTK format (e.g, vtk, .vti, .vtr) in the case directory.
 
 ### 3. Visualising result
-Paraview can be used to read VTK format and visualise the simulation result.
+We use Paraview to read VTK output files and visualise the simulation result.
 
 Open the VTK files in Paraview (_File → Open..._) by selecting each of the VTK filegroup:
 
 <img src="https://user-images.githubusercontent.com/3300735/58014351-8eeac100-7af0-11e9-8a41-64be6bc2e5d0.png" width="600">
 
-Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button in the _Properties_ panel to apply the files. Then, you should see the domain frame and initial particles in the _RenderView_ window, and you can use <img src="https://user-images.githubusercontent.com/3300735/58017924-58657400-7af9-11e9-9577-0c28b5a482c6.png" width="150"> buttons to play with the simulation:
+Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button in the _Properties_ panel to apply the files. Then, you should see the domain frame and initial particles in the _RenderView_ window, and you can use <img src="https://user-images.githubusercontent.com/3300735/58017924-58657400-7af9-11e9-9577-0c28b5a482c6.png" width="150"> buttons to view the animation:
 
 <img src="https://user-images.githubusercontent.com/3300735/58016473-9eb8d400-7af5-11e9-8e1b-ef20da3ae1ea.png"
 width="600">
 
 At this point, particles are represented as points in Paraview. To illustrate them in sphere:
-1. Select the _atom\_\*_ item in the _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, and the other is for particles. Make sure you choose the one for particles). 
+1. Select _atom\_\*_ item in the _Pipeline Browser_ (note that there are two items named _atom\_\*_, one is for bounding box, and the other is for particles. Make sure you choose the one for particles). 
 
 2. Select _Filters → Alphabetical → Glyph_ or click on <img src="https://user-images.githubusercontent.com/3300735/58017424-1851c180-7af8-11e9-8d4d-11efe90d2cca.png" width="30"> button. This will create a new item named _Glyph1_ in the _Pipeline Browser_.
 
-3. Select the _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Glyph Type_ to "Sphere", set the _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, set the _Glyph model_ to "All Points".
+3. Select _Glyph1_ item in the _Pipeline Browser_. Then, in the _Properties_ panel: set _Glyph Type_ to "Sphere", set _Scale Array_ to "diameter", set the value in _Scale Factor_ to 1, and set _Glyph model_ to "All Points".
 
-4. Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as sphere in their own sizes.
+4. Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and particles will be shown as spheres in their own sizes.
 
-5. You can also set the coloring scheme by changing the settings in the _Coloring_ section. for example, display the particle color based on _type_, in this case, blue is for heterotrophs and red is for EPS:
+5. You can also set coloring scheme in the _Coloring_ section. For example, rendering particle based on their _type_, in this case, blue is for heterotrophs and red is for EPS:
 
 <img src="https://user-images.githubusercontent.com/3300735/58022387-3ffb5680-7b05-11e9-8df1-485acfdcb56c.png" width = "600">
 
@@ -89,7 +89,7 @@ Next, we show how to visualise grid information which, in this case, is nutrient
 2. Select _Filters → Alphabetical → GroupDatasets_ or click on <img src="https://user-images.githubusercontent.com/3300735/58022855-4d651080-7b06-11e9-9486-d46dfc718006.png" width="30"> button
 to group the items, then apply the change by clicking <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button.
 
-3. Select one of the _GroupDatasets1_ items in the _Pipeline Browser_. Then, in the _Properties_ panel: set the _Representation_ to "Surface", set the nutrient field you'd like to see in _Coloring_ section, and adjust _Opacity_ (in some Paraview versions, you may also need to select _Enable OSPRay_ ). 
+3. Select one of the _GroupDatasets1_ items in the _Pipeline Browser_. Then, in the _Properties_ panel: set _Representation_ to "Surface", select any nutrient field you'd like to view in the _Coloring_ section, and adjust _Opacity_ (in some Paraview versions, you may need to select _Enable OSPRay_ to make opacity feature work). 
 
 4. Click <img src="https://user-images.githubusercontent.com/3300735/58948667-877b1700-8782-11e9-92ed-e6ee4a99db69.png" width="80"> button and it will look like:
 
