@@ -49,7 +49,7 @@ We consider the case _c1-deform-fixwall-0.6u_ provided in _/NUFEB/examples/PAPER
 To run the simulation, go to the case directory and run the _AllrunParallel.sh_ script file:
 <pre>
 cd examples/PAPER-NUFEB-TOOL/c1-deform-fixwall-0.6u
-./Allrun.sh
+./AllrunParallel.sh
 </pre>
 The simulation will run with 4 processes and take about 10 mins to finish due to the complexity of the model. Once it finishes, type the following commands to reconstruct a decomposed case and convert the result into VTK format:
 <pre>
