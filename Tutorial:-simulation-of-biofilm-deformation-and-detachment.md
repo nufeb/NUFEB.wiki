@@ -29,8 +29,8 @@ The current version of SediFoam is supported by OpenFoam 2.3.0, 2.3.x, 2.4.0. Yo
 
 **Note:** If you are using Ubuntu 19.x or Ubuntu 20.x, follow the OpenFoam installation guide for Ubuntu 18.04. The only change is in the Steps 8 and 9, set the values of WM_CC/WM_CXX with gcc-9/g++-9 since the default c/c++ compilers installed in the new Ubuntu releases is no longer 5.x:
 <pre>
-export WM_CC='gcc-5'
-export WM_CXX='g++-5'
+export WM_CC='gcc-9'
+export WM_CXX='g++-9'
 echo "alias of240='source \$HOME/OpenFOAM/OpenFOAM-2.4.0/etc/bashrc $FOAM_SETTINGS; export WM_CC=gcc-9; export WM_CXX=g++-9'" >> $HOME/.bashrc
 </pre>
 
