@@ -43,13 +43,22 @@ cd ..
 This step will generate an executable file named _lmp_mpi_ in _/NUFEB/lammps/src/_ directory.
 
 ### 2. Running simulation
-Let's use the case _biofilm-het_ provided in _/NUFEB/examples/_ directory as an example. The model describes a biofilm formation scenario, where the biofilm is grown from 40 initial heterotrophs for 9 days. Extracellular Polymeric Substances (EPS) are also excreted from the heterotrophs during the growth.
+Let's use the case _biofilm-het_ provided in _/NUFEB/examples/_ directory as an example. The model describes a biofilm formation scenario, where the biofilm is grown from 40 initial heterotrophs for 9 days. Extracellular Polymeric Substances (EPS) are also excreted from the heterotrophs during the growth. 
+
+Note: the simulation takes about 5-10 mins to finish depending on your computer configuration. We also provide a simplified version _/NUFEB/examples/biofilm-simple_ with smaller domain and mesh size which takes less than 1 min to finish. The execution process for the two cases are identical.
 
 To run the simulation, go to the case directory and run the executable by passing in the input file:
 <pre>
-cd examples/biofilm-het
+cd examples/biofilm-het 
 mpirun -np 4 lmp_mpi -in Inputscript-vtk.lammps
 </pre>
+or
+<pre>
+cd examples/biofilm-simple 
+mpirun -np 4 lmp_mpi -in Inputscript-vtk.lammps
+</pre>
+
+
 here we are using 4 processors to run the simulation (_-np 4_), meaning that the computational domain is divided into four sub-domains. Each sub-domain is distributed on a different processor to run a partial (1/4) simulation. 
 
 During the simulation, NUFEB will print pre-defined information on the screen such as time step, CPU time, number of microbes:
