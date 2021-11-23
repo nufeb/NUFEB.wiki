@@ -18,7 +18,7 @@ where
 
 Having the system model defined, the next step is to prepare an inputscript with the new species, nutrients and their parameters. It is always good to use existing NUFEB model file as template. Here we use the inputscript from examples/simple-growth which contains the basic processes for modelling microbial system, including microbial growth, division, nutrient transport and transform, atom-atom and atom-wall physical interactions. Make a copy of the folder with a different name, say 'mybiofilm'. 
 
-Now we want to modify the inputs to the new system settings. Open the examples/mybiofilm/atom.in file and make change to all areas related to the definitions and parameters of the new species types and nutrients, for example:
+Now we want to modify the inputs for the new system. Open the examples/mybiofilm/atom.in file and make change to all the sections related to the definitions and parameters of the new species types and nutrients, for example:
 
 <img src="https://user-images.githubusercontent.com/3300735/143018591-159874ab-ae9f-4441-8962-0579a8827939.png" width="400">
 
