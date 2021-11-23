@@ -16,7 +16,7 @@ where
 
 ### 2. Prepare input files
 
-Having the system model defined, the next step is to prepare an inputscript with the new species, nutrients and their parameters. It is always good to use existing NUFEB model file as template. Here we use the inputscript from examples/simple-growth which contains the basic processes for modelling microbial system, including microbial growth, division, nutrient transport and transform, atom-atom and atom-wall physical interactions. Make a copy of the folder with a different name, say 'mybiofilm'. 
+Having the system model defined, the next step is to prepare inputscript with the new species, nutrients and their parameters. It is always good to use existing NUFEB model file as template. Here we use the inputscript from examples/simple-growth which contains the basic processes for modelling microbial system, including microbial growth, division, nutrient transport and transform, atom-atom and atom-wall physical interactions. Make a copy of the folder with a different name, for example, 'mybiofilm'. 
 
 Now we want to modify the inputs for the new system. Open the examples/mybiofilm/atom.in file and make change to all the sections related to the definitions and parameters of the new species types and nutrients, for example:
 
@@ -32,9 +32,13 @@ NUFEB does not support customizing growth equations via inputscript, which means
 
 In src/USER-NUFEB/fix_bio_kinetics_monod.h, add the following lines at the end of variable declaration section:
 <pre>
-int inut, ianti;
-void growth_spec1(int, int);
-void growth_spec2(int, int);
+class FixKineticsMonod : public Fix {
+  ....
+  int inut, ianti;
+  void growth_spec1(int, int);
+  void growth_spec2(int, int);
+  ....
+}
 </pre>
 
 <img src="https://user-images.githubusercontent.com/3300735/143068861-8e744eea-fd3b-40e2-a64d-95757dc69648.png" width="400">
@@ -69,7 +73,7 @@ void FixKineticsMonod::growth(double dt, int gflag) {
 
 <img src="https://user-images.githubusercontent.com/3300735/143073781-ed01bd7f-0910-4df8-a148-6be421fc15ec.png" width="800">
 
-* Invoke growth functions from growth (double, int)
+* Invoke growth functions 
 <pre>
 void FixKineticsMonod::growth(double dt, int gflag) {
  ....
@@ -78,8 +82,8 @@ void FixKineticsMonod::growth(double dt, int gflag) {
  } else if (spec == SPEC2) {
    growth_spec2(i,grid);
  }
-}
  ....
+}
 </pre>
 
 <img src="https://user-images.githubusercontent.com/3300735/143073850-a773e7bc-a6c7-4d68-be54-50374aa71abb.png" width="600">
@@ -87,6 +91,7 @@ void FixKineticsMonod::growth(double dt, int gflag) {
 * Implementation of the growth functions: 
 
 <pre>
+....
 void FixKineticsMonod::growth_spec1(int i, int grid) {
   double r1 = mu[i] * (nus[inut][grid] / (ks[i][inut] + nus[inut][grid]));
   nur[inut][grid] += (-1/yield[i]) * r1 * xdensity[i][grid];
@@ -98,6 +103,7 @@ void FixKineticsMonod::growth_spec2(int i, int grid) {
   nur[inut][grid] += (-1/yield[i]) * r1 * xdensity[i][grid];
   growrate[i][0][grid] = r1;
 }
+....
 </pre>
 
 <img src="https://user-images.githubusercontent.com/3300735/143073866-9de4fbb0-eedb-4947-8904-bbd992652bdf.png" width="800">
