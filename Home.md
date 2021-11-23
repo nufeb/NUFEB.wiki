@@ -8,6 +8,7 @@ Get started
 Tutorials
    * [Tutorial: simulation of biofilm growth](https://github.com/nufeb/NUFEB/wiki/Tutorial:-simulation-of-biofilm-growth)
    * [Tutorial: simulation of biofilm deformation and detachment](https://github.com/nufeb/NUFEB/wiki/Tutorial:-simulation-of-biofilm-deformation-and-detachment)
+   * [Tutorial: extend NUFEB with new growth model] (https://github.com/nufeb/NUFEB/wiki/Tutorial:-extend-NUFEB-with-new-microbial-species)
 
 Videos
    * [Video: PAPER_NUFEB_TOOL](https://github.com/nufeb/NUFEB/wiki/Video:-PAPER_NUFEB_TOOL)
