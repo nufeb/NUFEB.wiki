@@ -1,7 +1,7 @@
 This tutorial provides guidance on developing your own microbial system with new species types and their catabolic models. This requires some coding works to implement their growth equations into the NUFEB codebase. Before doing, make sure none of the growth model provided in NUFEB (fix bio/kinetics/monod) can be applied to your system.
 
 ### 1. Define system
-Let's suppose your system contains two types of species named 'spec1' and 'spec2' . Both spec1 and spec2 utilise nutrient 'nut' for their growth, and the growth of spec2 is further inhibited by antibiotics ‘anti’. The corresponding ODEs are as follow:
+Let's suppose the system contains two types of species named 'spec1' and 'spec2' . Both spec1 and spec2 utilise nutrient 'nut' for their growth, and the growth of spec2 is further inhibited by antibiotics ‘anti’. The corresponding ODEs are as follow:
 
 
 <img src="https://nufeb.readthedocs.io/en/master/_images/math/bd4f57aa961c0a50c3cf245d9988232810d307a9.png" width="400">
