@@ -30,7 +30,8 @@ Next, we need to add a few lines in examples/mybiofilm/inputscript.lammps for se
 
 NUFEB does not support customizing growth equations via inputscript, which means they have to be hard coded into the NUFEB codebase and reinstall the tool. To do that, we need to extend two source files: the header file src/USER-NUFEB/fix_bio_kinetics_monod.h and its implementation file src/USER-NUFEB/fix_bio_kinetics_monod.cpp
 
-In src/USER-NUFEB/fix_bio_kinetics_monod.h, add the following lines at the end of variable declaration section:
+In src/USER-NUFEB/fix_bio_kinetics_monod.h, add the following lines at the end of variable declaration section. Here, variables "inut" and "ianti" are the indexes of the two nutrients defined in the inputscript.
+
 <pre>
 class FixKineticsMonod : public Fix {
   ....
@@ -88,7 +89,7 @@ void FixKineticsMonod::growth(double dt, int gflag) {
 
 <img src="https://user-images.githubusercontent.com/3300735/143073850-a773e7bc-a6c7-4d68-be54-50374aa71abb.png" width="600">
 
-* Implementation of the growth functions: 
+* Implementation of the growth functions:
 
 <pre>
 ....
@@ -105,6 +106,16 @@ void FixKineticsMonod::growth_spec2(int i, int grid) {
 }
 ....
 </pre>
+
+where *mu[i]* and *yield[i]* are the maximum growth rate and yield constants of species type *i* (given in the inputscript).
+
+*ks[i][ianti]* and *ks[i][inut]* are the Ks constants of species *i* w.r.t, nutrients "anti" and "nut", respectively (given in the inputscript).
+
+*nus[inut][grid]* and *nur[ianti][grid]* are the local (grid) concentration and reaction rates (of "nut" or "anti").
+
+*xdensity[i][grid]* is the local biomass density of species *i*
+
+*growrate[i][0][grid]* is the local calculated growth rate of species *i*.
 
 <img src="https://user-images.githubusercontent.com/3300735/143073866-9de4fbb0-eedb-4947-8904-bbd992652bdf.png" width="800">
 
