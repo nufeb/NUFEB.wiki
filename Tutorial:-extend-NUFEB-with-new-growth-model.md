@@ -52,7 +52,7 @@ enum{HET, AOB, NOB, ANA, COM, EPS, DEAD, SPEC1, SPEC2};
 
 <img src="https://user-images.githubusercontent.com/3300735/143073718-8011bab2-bca7-477d-bc97-60e69496504a.png" width="500">
 
-* Initialise nutrient and species indexes in init_param(), note that the strings in the strcmp() (e.g, "nut", "spec1", etc) must be consistent with the name used in the inputscript:
+* Initialise nutrient and species indexes in init_param(). Note that the Strings passing to the function strcmp() (i.e, "nut", "anti", "spec1", "spec2") must be consistent with the species or nutrient names defined in the inputscript:
 
 <pre>
 void FixKineticsMonod::growth(double dt, int gflag) {
